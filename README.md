@@ -1,7 +1,5 @@
 # key-leak-check
 
-> No install needed: [exposed API key checker in the browser](https://aireviewready.in/checks/exposed-api-key-checker/).
-
 Find secret API keys that end up in the **browser**. Built for people shipping AI apps on
 Next.js, Vite / React, Create React App, Expo, SvelteKit, Nuxt and Astro, where the most
 common leak is not a committed `.env` file but an OpenAI / Anthropic / Gemini / Stripe key
